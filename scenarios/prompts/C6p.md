@@ -1,0 +1,1 @@
+Leia os documentos em `fixtures/public/adrs/` e o `fixtures/public/README.md` e monte uma tabela Markdown com as colunas: Documento | Decisão principal | Dependências cruzadas | Citação literal (máx. 20 palavras). Não edite nenhum arquivo.

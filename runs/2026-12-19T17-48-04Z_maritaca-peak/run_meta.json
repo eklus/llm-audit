@@ -1,0 +1,20 @@
+{
+  "label": "maritaca-peak",
+  "provider": "maritaca",
+  "pro": "sabia-s5",
+  "flash": "sabia-s5-nano",
+  "deep": "",
+  "currency": "BRL",
+  "balance_start": null,
+  "balance_end": null,
+  "balance_delta": 1.08,
+  "created_utc": "2026-12-19 17:48:04",
+  "data_utc": "2026-12-19 17:48:04",
+  "reconstructed": true,
+  "missing_artifacts": [
+    "litellm.log",
+    "responses/*",
+    "artifacts/C4_tariff_window.py",
+    "artifacts/C4_test_tariff_window.py"
+  ]
+}

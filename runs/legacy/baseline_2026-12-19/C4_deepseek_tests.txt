@@ -1,0 +1,14 @@
+test_deepseek_fim_janela_0400_utc (test_tariff_window.ClassifyTariffWindowTests) ... ok
+test_deepseek_fim_janela_1000_utc (test_tariff_window.ClassifyTariffWindowTests) ... ok
+test_deepseek_peak_inicio_0100_utc (test_tariff_window.ClassifyTariffWindowTests) ... ok
+test_deepseek_peak_inicio_0600_utc (test_tariff_window.ClassifyTariffWindowTests) ... ok
+test_maritaca_limite_0600_brt (test_tariff_window.ClassifyTariffWindowTests) ... ok
+test_offset_explicito_convertido_para_utc (test_tariff_window.ClassifyTariffWindowTests) ... ok
+test_sabado_0200_utc_fora_de_peak (test_tariff_window.ClassifyTariffWindowTests) ... ok
+test_sem_timezone_lanca_value_error (test_tariff_window.ClassifyTariffWindowTests) ... ok
+test_string_invalida_lanca_value_error (test_tariff_window.ClassifyTariffWindowTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK

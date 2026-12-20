@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.tmp
+
+# Arquivos temporarios e logs pesados de execucoes locais
+runs/*/litellm.log
+runs/**/spendlogs_full.csv
+runs/**/baseline_request_ids.txt
+runs/**/litellm_rescue.log
+runs/*/secret_scan.txt
+
+# Overrides locais e segredos acidentais
+config/local-override.yml
+config/helpers.local.zsh
+config/env.json
+.env
+*.env
+*.key
+*.token
+
+# Sistema
+.DS_Store

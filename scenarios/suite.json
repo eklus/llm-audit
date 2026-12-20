@@ -1,0 +1,56 @@
+[
+  {
+    "id": "C1",
+    "title": "Descoberta e bootstrap do workflow",
+    "tier": "pro",
+    "session": "new",
+    "validator": "none",
+    "prompt": "scenarios/prompts/C1.md",
+    "notes": "Manter a sessao aberta para C2p (cache quente)."
+  },
+  {
+    "id": "C2p",
+    "title": "Leitura guiada e cache quente (fixtures publicos)",
+    "tier": "pro",
+    "session": "reuse",
+    "validator": "none",
+    "prompt": "scenarios/prompts/C2p.md",
+    "notes": "Reutilizar a mesma sessao de C1."
+  },
+  {
+    "id": "C3p",
+    "title": "Code review statico de script shell (fixture)",
+    "tier": "pro",
+    "session": "new",
+    "validator": "none",
+    "prompt": "scenarios/prompts/C3p.md",
+    "notes": "Sessao nova, sem edicao de arquivos."
+  },
+  {
+    "id": "C4",
+    "title": "Ciclo agentico TDD completo (audit_sandbox/)",
+    "tier": "pro",
+    "session": "new",
+    "validator": "c4_tdd",
+    "prompt": "scenarios/prompts/C4.md",
+    "notes": "Aguardar conclusao completa (Worked for ... / done ...) antes de pressionar ENTER."
+  },
+  {
+    "id": "C6p",
+    "title": "Leitura multi-arquivo e tabela de ADRs (fixtures)",
+    "tier": "pro",
+    "session": "new",
+    "validator": "c6_adrs",
+    "prompt": "scenarios/prompts/C6p.md",
+    "notes": "Roda antes de C5 para evitar troca extra de tier PRO -> FLASH -> PRO."
+  },
+  {
+    "id": "C5",
+    "title": "Classificacao de logs em JSON estrito (Tier FLASH)",
+    "tier": "flash",
+    "session": "new",
+    "validator": "c5_json",
+    "prompt": "scenarios/prompts/C5.md",
+    "notes": "O runner configura PRO=flash e FLASH=flash para forcar o loop principal no modelo leve."
+  }
+]

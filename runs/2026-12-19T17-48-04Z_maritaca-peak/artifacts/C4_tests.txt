@@ -1,0 +1,15 @@
+test_dom_0100z_brt_2200_offpeak_em_ambos (test_tariff_window.ClassifyTariffWindowTest) ... ok
+test_forma_com_deslocamento_explicito_e_aceita (test_tariff_window.ClassifyTariffWindowTest) ... ok
+test_sab_0200z_weekend_zera_pico_do_deepseek (test_tariff_window.ClassifyTariffWindowTest) ... ok
+test_seg_0100z_maritaca_offpeak_deepseek_peak (test_tariff_window.ClassifyTariffWindowTest) ... ok
+test_seg_0400z_fora_das_faixas_de_pico (test_tariff_window.ClassifyTariffWindowTest) ... ok
+test_seg_0600z_maritaca_offpeak_deepseek_peak (test_tariff_window.ClassifyTariffWindowTest) ... ok
+test_seg_0900z_maritaca_peak_apos_0600_brt (test_tariff_window.ClassifyTariffWindowTest) ... ok
+test_seg_1000z_maritaca_peak_deepseek_offpeak (test_tariff_window.ClassifyTariffWindowTest) ... ok
+test_sem_fuso_explicito_levanta_valueerror (test_tariff_window.ClassifyTariffWindowTest) ... ok
+test_texto_invalido_levanta_valueerror (test_tariff_window.ClassifyTariffWindowTest) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK

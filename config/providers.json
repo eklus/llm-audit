@@ -1,0 +1,16 @@
+{
+  "maritaca": {
+    "pro": "sabia-s5",
+    "flash": "sabia-s5-nano",
+    "deep": "",
+    "currency": "BRL",
+    "note": "Maritaca via openai/ no LiteLLM. Compatibilidade de parametros ajustada via preset; metricas consolidadas nas rodadas publicadas em runs/."
+  },
+  "deepseek": {
+    "pro": "deepseek-v4-pro",
+    "flash": "deepseek-v4-flash",
+    "deep": "",
+    "currency": "USD",
+    "note": "DeepSeek via anthropic/ no LiteLLM. Na baseline publica de 2026-12-19 concluiu os cenarios com 0 falhas roteadas e TDD 9/9."
+  }
+}

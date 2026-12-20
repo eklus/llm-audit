@@ -1,0 +1,1 @@
+Audite `fixtures/public/scripts/retry_helper.sh` procurando bugs, condições de corrida, exposição de dados e melhorias YAGNI. Liste apenas achados reais com número de linha e patch mínimo sugerido. Não edite nenhum arquivo.

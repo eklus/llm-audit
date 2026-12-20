@@ -1,0 +1,16 @@
+provider,scenario,run,start_utc,end_utc,wall_s,pass_fail,notes
+maritaca,C1,1,2026-12-19 00:11:58,2026-12-19 00:20:48,530,PASS,validate-framework_3x_fail
+maritaca,C2a,1,2026-12-19 00:20:48,2026-12-19 00:22:14,86,PASS,33s_cache_quente_1
+maritaca,C2b,1,2026-12-19 00:22:14,2026-12-19 00:24:18,124,PASS,85s_cache_quente_2
+maritaca,C3,1,2026-12-19 00:27:04,2026-12-19 00:31:15,251,PASS,6_achados_sem_edicao
+maritaca,C4,1,2026-12-19 00:31:29,2026-12-19 00:32:46,77,FAIL,blocked_param_compat
+maritaca,C6,1,2026-12-19 00:36:46,2026-12-19 00:39:07,141,PASS,c6_adrs_ok
+maritaca,C5,1,2026-12-19 00:39:28,2026-12-19 00:41:32,124,PASS,c6_adrs_ok
+maritaca,C5,1,2026-12-19 00:41:40,2026-12-19 00:42:19,39,PASS,c5_nano
+deepseek,C1,1,2026-12-19 00:44:08,2026-12-19 00:45:37,89,PASS,c1_ok_sem_aviso_classificador
+deepseek,C2a,1,2026-12-19 00:45:37,2026-12-19 00:46:32,55,PASS,c2a_cache_quente_1
+deepseek,C2b,1,2026-12-19 00:46:32,2026-12-19 00:43:01,-211,PASS,c2b_cache_quente_2
+deepseek,C3,1,2026-12-19 00:47:59,2026-12-19 00:50:07,128,PASS,c3_5_achados_sem_edicao
+deepseek,C4,1,2026-12-19 00:50:41,2026-12-19 00:54:15,214,PASS,c4_tdd_red_green_9_9
+deepseek,C6,1,2026-12-19 00:54:34,2026-12-19 00:55:58,84,PASS,c6_adrs_19s_tabela
+deepseek,C5,1,2026-12-19 00:56:42,2026-12-19 00:57:42,60,PASS,c5_flash

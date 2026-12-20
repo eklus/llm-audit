@@ -1,0 +1,20 @@
+test_tariff_window (unittest.loader._FailedTest) ... ERROR
+
+======================================================================
+ERROR: test_tariff_window (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_tariff_window
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.10/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "<WORKSPACE>/audit_sandbox/test_tariff_window.py", line 16, in <module>
+    from audit_sandbox.tariff_window import classify_tariff_window
+ModuleNotFoundError: No module named 'audit_sandbox.tariff_window'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

@@ -1,0 +1,33 @@
+{
+  "_note": "Tarifas unitarias em USD/token verificadas contra o seu proxy LiteLLM (arquivo de configuracao do gateway) em 2026-12-18/19 (reconciliacao $0.0000000000 vs LiteLLM_SpendLogs). Atualize caso o provedor ou as tarifas mudem.",
+  "models": {
+    "deepseek-v4-pro": {
+      "upstream": "anthropic/deepseek-v4-pro",
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06,
+      "cache_creation_input_token_cost": 0.0,
+      "cache_read_input_token_cost": 2.2e-08
+    },
+    "deepseek-v4-flash": {
+      "upstream": "anthropic/deepseek-flash",
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07,
+      "cache_creation_input_token_cost": 0.0,
+      "cache_read_input_token_cost": 3e-09
+    },
+    "sabia-s5": {
+      "upstream": "openai/S5",
+      "input_cost_per_token": 9.7e-08,
+      "output_cost_per_token": 4.86e-07,
+      "cache_creation_input_token_cost": 0.0,
+      "cache_read_input_token_cost": 1e-08
+    },
+    "sabia-s5-nano": {
+      "upstream": "openai/S5-nano",
+      "input_cost_per_token": 1.9e-08,
+      "output_cost_per_token": 1.17e-07,
+      "cache_creation_input_token_cost": 0.0,
+      "cache_read_input_token_cost": 2e-09
+    }
+  }
+}
