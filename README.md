@@ -146,5 +146,6 @@ Painéis gerados nas rodadas de auditoria Maritaca × DeepSeek (`runs/`, baselin
 
 - Código e documentação sob **Apache-2.0** (ver `LICENSE`); atribuição e marcas em `NOTICE`.
 - Contribuições: `CONTRIBUTING.md` · Segurança: reporte privado via GitHub *Private Vulnerability Reporting* (ver `SECURITY.md`).
+- Ecossistema: [Backforend / Eklus Engine](https://backforend.com/eklus?utm_source=github-llm-audit&utm_medium=readme&utm_campaign=llm-audit)
 - Contato institucional: `contato@backforend.com.br` · `legal@backforend.com.br`.
 - Rodadas publicadas: baseline v1 (`baseline_2026-12-19`, Maritaca vs DeepSeek) e rodada v2 (`2026-12-19T17-48-04Z_maritaca-peak`, reconstrução parcial — artefatos ausentes listados em `runs/README.md`). Limitações conhecidas documentadas em `docs/`.
