@@ -1,0 +1,23 @@
+{
+  "test": [
+    "mkdir", "-p", "/tmp/work", "&&",
+    "cp", "-R", ".", "/tmp/work", "&&",
+    "cd", "/tmp/work", "&&",
+    "python3", "-m", "unittest", "discover", "-s", "tests", "-v"
+  ],
+  "graph": [
+    "mkdir", "-p", "/tmp/work", "&&",
+    "cp", "-R", ".", "/tmp/work", "&&",
+    "cd", "/tmp/work", "&&",
+    "python3", "scripts/graphrag_generate_graph.py", "&&",
+    "test", "-s", "scripts/out/graph.json"
+  ],
+  "determinism": [
+    "mkdir", "-p", "/tmp/work", "&&",
+    "cp", "-R", ".", "/tmp/work", "&&",
+    "cd", "/tmp/work", "&&",
+    "python3", "scripts/graphrag_generate_graph.py", "--out", "/tmp/g1.json", "&&",
+    "python3", "scripts/graphrag_generate_graph.py", "--out", "/tmp/g2.json", "&&",
+    "cmp", "/tmp/g1.json", "/tmp/g2.json"
+  ]
+}
