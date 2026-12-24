@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 BACKFOREND LTDA
+#
+# Imagem de teste BYOI (ADR-028 D17) — stack Python 3.12 stdlib-only (o kit nao
+# usa `pip install` — ver README). Prepara SOMENTE o ambiente de execucao: base
+# Python + HOME/tempo gravaveis fora de /root e de /workspace. Compilar/executar
+# os testes (RED/GREEN) pertence ao test_runner no runtime, nunca ao build.
+#
+# Runtime do broker: --network=none, --read-only, --user 65534:65534,
+# tmpfs /tmp:rw,exec e /workspace:ro (bind mount oculta o basedir assado).
+
+FROM python:3.12-slim
+
+# HOME/cache gravaveis (so /tmp e gravavel no runtime): bytecode para fora das
+# fontes read-only e stdout/stderr sem buffering (logs em tempo real).
+ENV HOME=/tmp \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+# Sem dependencias externas: nada a pre-aquecer (stdlib apenas). Nenhum
+# ENTRYPOINT/CMD customizado — o broker injeta `sh -c <receita>` via run.go.
