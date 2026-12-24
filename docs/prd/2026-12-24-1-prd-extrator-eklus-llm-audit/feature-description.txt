@@ -1,0 +1,8 @@
+Feature: 2026-12-24-1-prd-extrator-eklus-llm-audit
+Project: eklus-llm-audit
+Branch: eklus/prd-extrator-eklus-llm-audit
+Description: Extrator GraphRAG do Repo eklus-llm-audit
+Completed: 2026-12-24
+
+Stories:
+- [x] US-001: Extrator GraphRAG do repo eklus-llm-audit
